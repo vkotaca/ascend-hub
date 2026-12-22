@@ -847,3 +847,6 @@ body.fast-spin .hub-logo {
 /* App Store badge: on iPhone a tap or long-press should open the App Store, not select the badge */
 a[href*="apps.apple.com"], a[href*="apps.apple.com"] img { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 a[href*="apps.apple.com"] img { pointer-events: none; -webkit-user-drag: none; }
+
+/* Ascend App block as a branded card. Apple's badge itself stays unchanged; the padding keeps its clear space. */
+.footer-app { padding: 11px 16px; background: rgba(255,255,255,0.85); border: 1px solid var(--border); border-left: 3px solid var(--crimson); border-radius: 10px; }
