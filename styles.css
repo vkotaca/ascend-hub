@@ -208,6 +208,10 @@ body::before {
   pointer-events: none;
   animation: fadeUp 1.2s var(--ease) 2.0s forwards;
 }
+.hub-footer { align-items: center; gap: 18px; }
+.hub-social { display: flex; gap: 12px; pointer-events: auto; }
+.hub-social a { display: inline-flex; color: var(--ink-muted); transition: color 0.2s, transform 0.2s; }
+.hub-social a:hover { color: var(--ink); transform: translateY(-1px); }
 
 /* ── FLYWHEEL STAGE ── */
 .flywheel-stage {
