@@ -216,7 +216,7 @@ body::before {
 .footer-app { display: flex; align-items: center; gap: 12px; margin-right: auto; pointer-events: auto; }
 .footer-app-title { color: var(--ink-muted); }
 .footer-app .app-store-badge { display: inline-block; line-height: 0; }
-.footer-app .app-store-badge img { display: block; width: 135px; height: 40px; }
+.footer-app .app-store-badge img { display: block; width: 148px; height: 44px; }
 .footer-app-web { color: var(--ink-muted); text-decoration: none; transition: color 0.2s; }
 .footer-app-web:hover { color: var(--ink); }
 
@@ -843,3 +843,7 @@ body.fast-spin .hub-logo {
   white-space: nowrap;
   border: 0;
 }
+
+/* App Store badge: on iPhone a tap or long-press should open the App Store, not select the badge */
+a[href*="apps.apple.com"], a[href*="apps.apple.com"] img { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+a[href*="apps.apple.com"] img { pointer-events: none; -webkit-user-drag: none; }
