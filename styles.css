@@ -216,7 +216,7 @@ body::before {
 .footer-app { display: flex; align-items: center; gap: 12px; margin-right: auto; pointer-events: auto; }
 .footer-app-title { color: var(--ink-muted); }
 .footer-app .app-store-badge { display: inline-block; line-height: 0; }
-.footer-app .app-store-badge img { display: block; width: 120px; height: 40px; }
+.footer-app .app-store-badge img { display: block; width: 135px; height: 40px; }
 .footer-app-web { color: var(--ink-muted); text-decoration: none; transition: color 0.2s; }
 .footer-app-web:hover { color: var(--ink); }
 
