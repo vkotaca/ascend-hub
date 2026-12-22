@@ -212,6 +212,13 @@ body::before {
 .hub-social { display: flex; gap: 12px; pointer-events: auto; }
 .hub-social a { display: inline-flex; color: var(--ink-muted); transition: color 0.2s, transform 0.2s; }
 .hub-social a:hover { color: var(--ink); transform: translateY(-1px); }
+/* Ascend App block: same pieces as the footer block on every Ascend site, sized for this fixed footer */
+.footer-app { display: flex; align-items: center; gap: 12px; margin-right: auto; pointer-events: auto; }
+.footer-app-title { color: var(--ink-muted); }
+.footer-app .app-store-badge { display: inline-block; line-height: 0; }
+.footer-app .app-store-badge img { display: block; width: 120px; height: 40px; }
+.footer-app-web { color: var(--ink-muted); text-decoration: none; transition: color 0.2s; }
+.footer-app-web:hover { color: var(--ink); }
 
 /* ── FLYWHEEL STAGE ── */
 .flywheel-stage {
@@ -754,6 +761,11 @@ body::before {
   .chips { gap: 7px; }
 
   .hub-footer { padding: 0 20px 16px; font-size: 10px; letter-spacing: 0.16em; }
+  /* Phones scroll the stacked cards, so the footer sits at the end of the page
+     instead of floating over them, and the app block gets its own row. */
+  .hub-footer { position: static; flex-wrap: wrap; justify-content: center; row-gap: 14px; padding: 0 20px 28px; }
+  .footer-app { width: 100%; justify-content: center; margin-right: 0; }
+  .footer-app-title { display: none; }
 
   .mesh-blob { opacity: 0.42; }
 }
