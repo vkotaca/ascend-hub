@@ -852,4 +852,4 @@ a[href*="apps.apple.com"] img, a[href*="play.google.com"] img { pointer-events: 
 .footer-app { padding: 11px 16px; background: rgba(255,255,255,0.85); border: 1px solid var(--border); border-left: 3px solid var(--crimson); border-radius: 10px; }
 
 /* Ascend App: App Store and Google Play badges side by side in the fixed footer. */
-.footer-app .app-badges { display: flex; align-items: center; gap: 8px; }
+.footer-app .app-badges { display: flex; align-items: center; gap: 12px; }
