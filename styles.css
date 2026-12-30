@@ -853,3 +853,9 @@ a[href*="apps.apple.com"] img, a[href*="play.google.com"] img { pointer-events: 
 
 /* Ascend App: App Store and Google Play badges side by side in the fixed footer. */
 .footer-app .app-badges { display: flex; align-items: center; gap: 12px; }
+/* Phones: the two badges take the full row and the web link moves under them, so nothing squeezes or runs off the edge. */
+@media (max-width: 520px) {
+  .footer-app { flex-wrap: wrap; row-gap: 8px; }
+  .footer-app .app-badges { flex-wrap: wrap; justify-content: center; width: 100%; }
+  .footer-app-web { width: 100%; text-align: center; }
+}
